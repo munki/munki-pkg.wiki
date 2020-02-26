@@ -1,6 +1,6 @@
 This first page is for important notes learned the hard way from newbies such as myself.  
 
-The Payload folder
+# The Payload folder
 It's not listed on the readme anywhere, but if you want to put a file/script in a specific location on a mac, you create the folder structure under your project folder/payload
 
 I.E:  If you want a script to be in /usr/local/outset/login-once, your project folder would have this:
